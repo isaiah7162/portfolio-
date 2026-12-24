@@ -26,7 +26,7 @@ assert Page.links and set(Page.links)<=slugs,set(Page.links)-slugs
 featured=re.search(r"featured=\[([^\]]*)\]",(root/'desk.js').read_text()).group(1).replace("'",'').split(',')
 assert set(featured)<=slugs and set(featured)<=set(Page.links)
 quant=next(x for x in projects if x['slug']=='quant')
-assert quant['title']==quant['card']=='Quantitative Analyst Intern' and quant['cat']=='Internships'
+assert quant['title']==quant['card']=='Quantitative Researcher Intern' and quant['cat']=='Internships'
 assert 'not a diagnostic' in json.dumps(next(p for p in projects if p['slug']=='visible'))
 assert next(p for p in projects if p['slug']=='protein-function-predictor')['status']=='In development'
 assert 'watersight' not in slugs
